@@ -1,0 +1,1 @@
+{"version":3,"file":"console-logger.d.ts","sourceRoot":"","sources":["../../../src/out/console/console-logger.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,aAAa,EAAE,MAAM,6CAA6C,CAAC;AAI5E,qBAAa,aAAc,YAAW,aAAa;IAE/C,OAAc,QAAQ,EAAE,aAAa,CAAC;IAEtC,OAAO;IAEA,GAAG,CAAC,GAAG,IAAI,EAAE,GAAG,GAAG,IAAI;IAGvB,KAAK,CAAC,GAAG,IAAI,EAAE,GAAG,GAAG,IAAI;IAGzB,GAAG;WAII,WAAW;CAO5B"}

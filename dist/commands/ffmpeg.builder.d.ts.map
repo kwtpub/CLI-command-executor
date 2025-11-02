@@ -1,0 +1,1 @@
+{"version":3,"file":"ffmpeg.builder.d.ts","sourceRoot":"","sources":["../../src/commands/ffmpeg.builder.ts"],"names":[],"mappings":"AAAA,qBAAa,aAAa;IACtB,OAAO,CAAC,SAAS,CAAS;IAC1B,OAAO,CAAC,UAAU,CAAS;IAC3B,OAAO,CAAC,OAAO,CAAkC;;IAMjD,KAAK,CAAC,SAAS,EAAE,MAAM;IAKvB,YAAY,CAAC,KAAK,EAAE,MAAM,EAAE,MAAM,EAAE,MAAM;IAK1C,MAAM,CAAC,UAAU,EAAE,MAAM;CAa5B"}
